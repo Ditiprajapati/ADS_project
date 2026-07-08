@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Flight Booking Portal - Book</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <h2 class="site-title">Flight Booking Portal</h2>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="book.html">Book</a>
+      <a href="cancel.html">Cancel</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<div class="spacer"></div>
+
+<main class="container">
+
+  <h1 class="page-title">Book Flight</h1>
+
+  <section class="card" id="book-form">
+
+    <label>
+      Flight ID
+      <input id="book-flight-id" placeholder="Enter flight id (e.g. F001)"/>
+    </label>
+
+    <label>
+      Your Name
+      <input id="book-user-name" placeholder="Your name"/>
+    </label>
+
+    <label>
+      Seats
+      <input id="book-seats" type="number" min="1" value="1"/>
+    </label>
+
+    <div class="form-actions">
+      <button id="book-btn" class="primary">Book</button>
+      <a href="flights.html" class="secondary-link">Back to Flights</a>
+    </div>
+
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

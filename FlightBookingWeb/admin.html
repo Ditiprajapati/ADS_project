@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Flight Booking Portal - Admin</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <h2 class="site-title">Flight Booking Portal</h2>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="book.html">Book</a>
+      <a href="cancel.html">Cancel</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<div class="spacer"></div>
+
+<main class="container">
+  <section class="card">
+
+    <h1 class="page-title">Admin Panel</h1>
+
+    <div class="admin-layout">
+
+      <!-- LEFT: Add / Edit Flight -->
+      <div class="admin-form">
+        <h3>Add / Edit Flight</h3>
+
+        <label>Flight ID
+          <input id="admin-id"/>
+        </label>
+
+        <label>Airline
+          <input id="admin-airline"/>
+        </label>
+
+        <label>From
+          <input id="admin-from"/>
+        </label>
+
+        <label>To
+          <input id="admin-to"/>
+        </label>
+
+        <label>Price
+          <input id="admin-price" type="number"/>
+        </label>
+
+        <label>Seats
+          <input id="admin-seats" type="number"/>
+        </label>
+
+        <div class="admin-buttons">
+          <button id="admin-add" class="primary">Add / Update</button>
+          <button id="admin-reset">Reset</button>
+        </div>
+      </div>
+
+      <!-- RIGHT: Flights Table -->
+      <div class="admin-table">
+        <h3>Flights (Admin)</h3>
+        <div id="admin-flights-table"></div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

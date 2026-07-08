@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Flight Booking Portal - Bookings / Cancel</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <h2 class="site-title">Flight Booking Portal</h2>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="flights.html">Flights</a>
+      <a href="book.html">Book</a>
+      <a href="cancel.html">Cancel</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<div class="spacer"></div>
+
+<main class="container">
+  <section class="card">
+    <h2>My Bookings</h2>
+
+    <div id="bookings-list"></div>
+
+    <div style="margin-top:12px">
+      <button id="cancel-last" class="danger">
+        Cancel Last Booking (Undo)
+      </button>
+    </div>
+
+    <p style="margin-top:10px;color:#555;">
+      *If seats are full, bookings are added to a waiting list (FIFO).
+    </p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
+
